@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="108" viewBox="0 0 200 108">
+  <rect width="200" height="108" rx="6" fill="#161b22"/>
+  <text x="100" y="14" text-anchor="middle" font-size="11" font-weight="500" font-family="sans-serif" fill="#ffffff">Heart rate</text>
+  <path d="M 10.0,61.2 L 20.6,74.0 L 31.2,76.6 L 41.8,74.0 L 52.4,75.3 L 62.9,58.6 L 73.5,52.2 L 84.1,68.9 L 94.7,52.2 L 105.3,50.9 L 115.9,45.8 L 126.5,27.8 L 137.1,56.1 L 147.6,39.4 L 158.2,39.4 L 168.8,35.5 L 179.4,50.9 L 190.0,47.1 L 190.0,70.2 L 179.4,63.8 L 168.8,62.5 L 158.2,65.1 L 147.6,63.8 L 137.1,65.1 L 126.5,66.3 L 115.9,65.1 L 105.3,68.9 L 94.7,61.2 L 84.1,76.6 L 73.5,80.5 L 62.9,84.3 L 52.4,88.2 L 41.8,86.9 L 31.2,88.2 L 20.6,85.6 L 10.0,84.3 Z" fill="#f85149" fill-opacity="0.08"/>
+  <path d="M 10.0,75.3 L 20.6,80.5 L 31.2,84.3 L 41.8,83.0 L 52.4,83.0 L 62.9,72.8 L 73.5,72.8 L 84.1,72.8 L 94.7,57.4 L 105.3,61.2 L 115.9,54.8 L 126.5,53.5 L 137.1,61.2 L 147.6,56.1 L 158.2,56.1 L 168.8,49.7 L 179.4,56.1 L 190.0,58.6 L 190.0,92.0 L 10,92.0 Z" fill="#f85149" fill-opacity="0.12"/>
+  <path d="M 10.0,75.3 L 20.6,80.5 L 31.2,84.3 L 41.8,83.0 L 52.4,83.0 L 62.9,72.8 L 73.5,72.8 L 84.1,72.8 L 94.7,57.4 L 105.3,61.2 L 115.9,54.8 L 126.5,53.5 L 137.1,61.2 L 147.6,56.1 L 158.2,56.1 L 168.8,49.7 L 179.4,56.1 L 190.0,58.6" fill="none" stroke="#f85149" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="41.8" y="105" text-anchor="middle" font-size="9" font-family="sans-serif" fill="#8b949e">06</text>
+  <text x="105.3" y="105" text-anchor="middle" font-size="9" font-family="sans-serif" fill="#8b949e">12</text>
+  <text x="168.8" y="105" text-anchor="middle" font-size="9" font-family="sans-serif" fill="#8b949e">18</text>
+</svg>
